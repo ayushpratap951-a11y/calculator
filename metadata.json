@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A futuristic 3D glassmorphism calculator with neon themes, full expression engine, persistent history, and customizable glass styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

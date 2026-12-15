@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official Privacy Policy for the Calculator Android application (com.aistudio.glasscalc.vxqrmk)." />
+  <meta name="robots" content="index, follow" />
+  <title>Privacy Policy — Calculator</title>
+  <style>
+    :root {
+      --bg-start: #050819;
+      --bg-end: #0b1436;
+      --surface: rgba(16, 26, 62, 0.74);
+      --surface-subtle: rgba(255, 255, 255, 0.05);
+      --border: rgba(56, 225, 255, 0.25);
+      --border-soft: rgba(255, 255, 255, 0.12);
+      --text-primary: #f4f7ff;
+      --text-secondary: #bcc9ea;
+      --accent: #22e1ff;
+      --badge-bg: rgba(34, 225, 255, 0.14);
+      --shadow: 0 20px 50px rgba(2, 6, 23, 0.45);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg-start: #eef4ff;
+        --bg-end: #f6f1ff;
+        --surface: rgba(255, 255, 255, 0.88);
+        --surface-subtle: rgba(15, 23, 54, 0.035);
+        --border: rgba(2, 132, 199, 0.24);
+        --border-soft: rgba(15, 23, 54, 0.1);
+        --text-primary: #0f172a;
+        --text-secondary: #475569;
+        --accent: #0284c7;
+        --badge-bg: rgba(2, 132, 199, 0.1);
+        --shadow: 0 18px 40px rgba(15, 23, 54, 0.08);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+      color: var(--text-primary);
+      background:
+        radial-gradient(circle at 12% 10%, rgba(34, 225, 255, 0.16), transparent 42%),
+        radial-gradient(circle at 88% 85%, rgba(139, 92, 246, 0.18), transparent 45%),
+        linear-gradient(160deg, var(--bg-start), var(--bg-end));
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .hero,
+    .toc,
+    main {
+      background: var(--surface);
+      border-radius: 24px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+    }
+
+    .hero {
+      border: 1px solid var(--border);
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 12px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 16px;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-grid strong {
+      color: var(--text-primary);
+    }
+
+    .toc {
+      border: 1px solid var(--border-soft);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-bottom: 24px;
+    }
+
+    .toc h2 {
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .toc-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 18px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.92rem;
+    }
+
+    .toc-list a {
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    .toc-list a:hover,
+    .toc-list a:focus {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    main {
+      border: 1px solid var(--border-soft);
+      padding: 32px 28px;
+      box-shadow: var(--shadow);
+    }
+
+    section {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    section:first-of-type {
+      padding-top: 0;
+    }
+
+    section:last-of-type {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.32rem;
+      line-height: 1.3;
+      color: var(--text-primary);
+      scroll-margin-top: 20px;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: var(--text-primary);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 1px 6px;
+      color: var(--text-primary);
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-soft);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-subtle);
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    td {
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 18px 14px 44px;
+      }
+
+      .hero,
+      main {
+        padding: 22px 18px;
+        border-radius: 18px;
+      }
+
+      .toc {
+        padding: 16px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="badge">Privacy Policy</span>
+      <h1>Privacy Policy for Calculator</h1>
+      <p>
+        This Privacy Policy describes how the <strong>Calculator</strong> Android application
+        (Package Name: <code>com.aistudio.glasscalc.vxqrmk</code>) handles information when you install
+        and use the app.
+      </p>
+      <div class="meta-grid">
+        <span><strong>Application:</strong> Calculator</span>
+        <span><strong>Package ID:</strong> <code>com.aistudio.glasscalc.vxqrmk</code></span>
+        <span><strong>Version:</strong> 1.0.0</span>
+        <span><strong>Last Updated:</strong> December 15, 2026</span>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Privacy Policy Navigation">
+      <h2>Sections</h2>
+      <ol class="toc-list">
+        <li><a href="#introduction">1. Introduction</a></li>
+        <li><a href="#info-we-collect">2. Information We Collect</a></li>
+        <li><a href="#info-not-collected">3. Information We Do Not Collect</a></li>
+        <li><a href="#how-used">4. How Information Is Used</a></li>
+        <li><a href="#local-storage">5. Local Data Storage</a></li>
+        <li><a href="#third-party">6. Third-Party Services</a></li>
+        <li><a href="#data-sharing">7. Data Sharing and Disclosure</a></li>
+        <li><a href="#data-security">8. Data Security</a></li>
+        <li><a href="#retention-deletion">9. Data Retention and Deletion</a></li>
+        <li><a href="#childrens-privacy">10. Children's Privacy</a></li>
+        <li><a href="#user-rights">11. User Privacy Rights</a></li>
+        <li><a href="#permissions">12. Permissions Used</a></li>
+        <li><a href="#changes">13. Changes to This Policy</a></li>
+        <li><a href="#contact">14. Contact Information</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <section id="introduction">
+        <h2>1. Introduction</h2>
+        <p>
+          <strong>Calculator</strong> (<code>com.aistudio.glasscalc.vxqrmk</code>) is an offline Android
+          utility application built for performing mathematical calculations, maintaining on-device
+          calculation history, and customizing visual themes and feedback controls.
+        </p>
+        <p>
+          The application operates entirely offline on your device without requiring account sign-in,
+          internet access, advertising networks, or third-party analytics services.
+        </p>
+      </section>
+
+      <section id="info-we-collect">
+        <h2>2. Information We Collect</h2>
+        <p>
+          <strong>Calculator does not collect, transmit, or receive personal information or user data on external servers.</strong>
+          The application does not request the Android <code>INTERNET</code> permission and contains no network transmission code.
+        </p>
+        <p>
+          To provide calculator features, the application saves the following utility data
+          <strong>exclusively on your local device</strong>:
+        </p>
+        <ul>
+          <li>
+            <strong>Calculation History:</strong> Expressions you evaluate with the equals key, formatted
+            and raw results, and local timestamps.
+          </li>
+          <li>
+            <strong>Application Preferences:</strong> Dark/Light glass mode, neon color palette, button
+            style, glow intensity, decimal precision, button sound toggle, haptic feedback toggle, and
+            any star rating selected inside the in-app rating dialog (stored locally only).
+          </li>
+        </ul>
+      </section>
+
+      <section id="info-not-collected">
+        <h2>3. Information We Do Not Collect</h2>
+        <p>Calculator does not collect, read, or transmit:</p>
+        <ul>
+          <li>Personal identifiers (name, email address, phone number, or physical address).</li>
+          <li>User accounts, passwords, or authentication tokens.</li>
+          <li>Precise or approximate geographic location.</li>
+          <li>Device identifiers, Advertising IDs, IP addresses, or hardware serials.</li>
+          <li>Contacts, photos, media files, camera, microphone, SMS, or call logs.</li>
+          <li>Clipboard contents (results are written to the clipboard only when you tap Copy; the app never reads your clipboard).</li>
+          <li>Cookies, tracking pixels, behavioral analytics, or advertising profiles.</li>
+        </ul>
+      </section>
+
+      <section id="how-used">
+        <h2>4. How Information Is Used</h2>
+        <p>Locally stored data is used solely on your device to:</p>
+        <ul>
+          <li>Display previous calculations in the History screen so you can reload, copy, or delete them.</li>
+          <li>Restore your chosen theme, decimal precision, sound, and vibration preferences across sessions.</li>
+          <li>Provide optional local vibration and standard Android key-click sounds when enabled.</li>
+          <li>Open Android's native share sheet with static recommendation text when you tap <strong>Share App</strong>.</li>
+        </ul>
+      </section>
+
+      <section id="local-storage">
+        <h2>5. Local Data Storage</h2>
+        <p>
+          All application data is stored inside the app's private Android storage sandbox using official
+          Android Jetpack libraries:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Storage Technology</th>
+                <th>Local File / Database</th>
+                <th>Stored Data</th>
+                <th>Transmitted to Developer?</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Android Room (SQLite)</td>
+                <td><code>glass_calculator_db</code></td>
+                <td>Typed expression, formatted expression, formatted result, raw result, and timestamp.</td>
+                <td>No</td>
+              </tr>
+              <tr>
+                <td>Jetpack DataStore Preferences</td>
+                <td><code>glass_calculator_settings.preferences_pb</code></td>
+                <td>Theme mode, neon palette, button style, decimal precision, sound toggle, haptic toggle, glow intensity, local rating value.</td>
+                <td>No</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong>Android OS Auto Backup &amp; Device Transfer:</strong> The application enables Android's
+          standard <code>allowBackup</code> configuration scoped strictly to <code>glass_calculator_db</code>
+          and <code>glass_calculator_settings.preferences_pb</code>. If you enable Android Auto Backup or
+          device-to-device transfer in your device's system settings, the Android operating system may back up
+          or transfer those two local files under your Google account backup settings. The developer has no
+          access to your Android backup data, and you can manage or disable backups anytime in Android Settings.
+        </p>
+      </section>
+
+      <section id="third-party">
+        <h2>6. Third-Party Services</h2>
+        <p>
+          Calculator does not integrate third-party analytics, advertising SDKs, crash reporters, payment
+          processors, social SDKs, or cloud backend services (including Firebase runtime SDKs). Only
+          official AndroidX / Jetpack and Kotlin Coroutines libraries are packaged in the release binary.
+        </p>
+        <ul>
+          <li>
+            <strong>Google Play:</strong> App downloads, updates, and platform diagnostics handled by Google
+            Play are governed by Google's Privacy Policy and your device settings.
+          </li>
+          <li>
+            <strong>Android Share Sheet:</strong> When you tap <em>Share App</em>, Android hands a static text
+            message to the app you select. Any actions inside that third-party app are governed by its own
+            privacy policy.
+          </li>
+        </ul>
+      </section>
+
+      <section id="data-sharing">
+        <h2>7. Data Sharing and Disclosure</h2>
+        <p>
+          Because Calculator does not collect or transmit user data to external servers or third parties,
+          we do not sell, rent, trade, or share personal data with any third party.
+        </p>
+      </section>
+
+      <section id="data-security">
+        <h2>8. Data Security</h2>
+        <p>
+          Your local history and preferences remain inside Android's private application sandbox protected
+          by operating-system access controls and device encryption. Cleartext HTTP traffic is disabled
+          (<code>usesCleartextTraffic="false"</code>), no background services or content providers are
+          exported, and release builds strip verbose debug logs.
+        </p>
+      </section>
+
+      <section id="retention-deletion">
+        <h2>9. Data Retention and Deletion</h2>
+        <p>You control all locally stored data directly on your device:</p>
+        <ul>
+          <li><strong>Delete Single Calculation:</strong> Open <strong>History</strong> and tap the delete icon next to any item.</li>
+          <li><strong>Clear All History:</strong> Open <strong>History</strong> and tap <strong>Clear History</strong>.</li>
+          <li><strong>Delete All App Data:</strong> Use Android <em>Settings &gt; Apps &gt; Calculator &gt; Storage &gt; Clear storage</em>, or uninstall the app.</li>
+        </ul>
+        <p>
+          Because no user accounts or remote server records exist, no separate account deletion request is required.
+        </p>
+      </section>
+
+      <section id="childrens-privacy">
+        <h2>10. Children's Privacy</h2>
+        <p>
+          Calculator is a general-purpose offline mathematical utility suitable for students and general users.
+          It does not knowingly collect personal information from children under 13 (or the applicable age of
+          digital consent), shows no advertisements, and offers no online communication features.
+        </p>
+      </section>
+
+      <section id="user-rights">
+        <h2>11. User Privacy Rights</h2>
+        <p>
+          Because all data stays locally on your device, you can review, modify, or erase all app-stored
+          records directly within Calculator or Android Settings. If you have questions regarding your
+          privacy rights under applicable laws (such as GDPR, CCPA/CPRA, or local regulations), you may
+          contact the developer using the contact details listed in Section 14.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2>12. Permissions Used by the Application</h2>
+        <p>Calculator requests no dangerous runtime permissions:</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Category</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.VIBRATE</code></td>
+                <td>Normal (install-time)</td>
+                <td>Provides optional haptic vibration when tapping calculator keys (can be disabled in Settings).</td>
+              </tr>
+              <tr>
+                <td><code>com.aistudio.glasscalc.vxqrmk.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code></td>
+                <td>Internal Signature Permission (AndroidX Core)</td>
+                <td>Automatically added by AndroidX Core to restrict internal non-exported broadcast receivers to the app. Does not access user data.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="changes">
+        <h2>13. Changes to This Privacy Policy</h2>
+        <p>
+          This Privacy Policy may be updated if the application's features, permissions, or data handling
+          practices change. Updates will be published at this URL with an updated <strong>Last Updated</strong> date.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>14. Contact Information</h2>
+        <p>
+          For privacy questions, support requests, or inquiries regarding <strong>Calculator</strong>
+          (<code>com.aistudio.glasscalc.vxqrmk</code>), please contact the developer via the official
+          <strong>Developer Contact</strong> email listed on the application's Google Play Store listing page.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Calculator (<code>com.aistudio.glasscalc.vxqrmk</code>) &bull; Privacy Policy &bull; Last Updated December 15, 2026</p>
+    </footer>
+  </div>
+</body>
+</html>

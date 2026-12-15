@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Only allow backup of non-sensitive local preferences and calculation history -->
+    <include domain="database" path="glass_calculator_db" />
+    <include domain="file" path="datastore/glass_calculator_settings.preferences_pb" />
+</full-backup-content>
